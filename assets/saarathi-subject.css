@@ -59,3 +59,5 @@ main .su-people .su-at{color:var(--moss);font-weight:600}
 .su-people dd{margin:0;padding-bottom:10px}
 .su-apply{padding-top:12px}
 .su-apply a{color:var(--moss);font-weight:600;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
+/* a place kept for an expert who has not joined yet */
+.su-face.su-open{background:none;border:2px dashed currentColor;font-weight:400}
