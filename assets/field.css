@@ -168,18 +168,16 @@ html[data-lang=hi] .ha-follow{line-height:1.6}
 
 /* 5 mission, purpose, principles: the same field, ploughed row by row, with the words as the crop */
 .ha-aim{--thread:var(--forest);--pt:clamp(56px,6vw,84px);position:relative;background:var(--leafy);color:var(--forest);padding:var(--pt) var(--pad) clamp(44px,4.6vw,66px)}
-.ha-aim h2{font-size:var(--text-h2);line-height:1.3;font-weight:600;color:var(--moss)}
-main .ha-mission{font:500 var(--text-h2)/1.2 var(--head);margin-top:.35em;text-wrap:pretty}
-html[data-lang=hi] main .ha-mission{font-size:var(--text-h2);line-height:1.5}
-main .ha-purpose{font-size:var(--text-h3);line-height:1.4;margin-top:.35em}
-html[data-lang=hi] main .ha-purpose{line-height:1.65}
+/* sizes here follow the size table: section heading, introduction, small heading */
+.ha-aim h2{font-size:var(--text-h2);line-height:1.3;font-weight:700;color:var(--moss)}
+main :is(.ha-mission,.ha-purpose){font:400 var(--text-lead)/1.55 var(--body);margin-top:.5em;max-width:46em;text-wrap:pretty}
+html[data-lang=hi] main :is(.ha-mission,.ha-purpose){line-height:1.75}
 .ha-rw,.ha-pr-h,.ha-pr li{position:relative}
 .ha-m{padding-bottom:clamp(34px,3.4vw,50px)}
 .ha-p{padding-block:clamp(34px,3.2vw,46px)}
 .ha-pr-h{padding:clamp(34px,3.2vw,46px) 0 0}
-.ha-pr{list-style:none;padding:0;font:500 var(--text-name)/1.08 var(--head);text-wrap:balance}
-html[data-lang=hi] .ha-pr{font-size:var(--text-name);line-height:1.4}
-@media (min-width:700px){.ha-pr{font-size:var(--text-name)}html[data-lang=hi] .ha-pr{font-size:var(--text-name)}}
+.ha-pr{list-style:none;padding:0;font:600 var(--text-h3)/1.4 var(--body);text-wrap:balance}
+html[data-lang=hi] .ha-pr{line-height:1.6}
 .ha-pr li{padding:clamp(26px,2.2vw,32px) 0 clamp(24px,1.9vw,27px)}
 html[data-lang=hi] .ha-pr li{padding-block:clamp(20px,1.9vw,26px)}
 :is(.ha-rw,.ha-pr-h,.ha-pr li)::before,:is(.ha-rw,.ha-pr-h,.ha-pr li)::after{content:"";position:absolute;box-sizing:border-box;border:0 solid var(--thread);pointer-events:none;--i:0px;--w:var(--ln);top:calc(var(--i) - var(--ln));bottom:var(--i);--rr:calc(var(--r) - var(--i))}
@@ -236,7 +234,6 @@ html[data-lang=hi] .ha-fpo h2{line-height:1.35;padding-bottom:.12em}
  .ha-board{width:var(--bw);margin:88px 0 calc((var(--drop) + 44px)*-1) var(--pad);padding:40px 46px 46px}
  .ha-ht .ha-walk{position:absolute;bottom:var(--drop);left:calc(var(--pad) + var(--bw) + 56px);right:calc(var(--pad) + 20px);padding:0}
  .ha-aim{--pt:clamp(110px,9vw,136px)}
- .ha-p{display:grid;grid-template-columns:36% minmax(0,1fr);align-items:baseline}.ha-p .ha-purpose{margin:0}
  .ha-fpo>img{height:clamp(420px,37cqw,560px);object-fit:cover;object-position:50% 62%}
  .ha-fpo-t{margin:-92px var(--pad) 0 0;padding:44px 56px 52px var(--pad);grid-template-columns:auto minmax(0,1fr);gap:clamp(48px,6cqw,88px);align-items:start}
 }
