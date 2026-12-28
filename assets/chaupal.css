@@ -5,21 +5,21 @@ main>[class^=ch-]{--drop:clamp(48px,5vw,72px)}
 [class^=ch-] .ha-things{--h:clamp(52px,5.6cqw,82px)}
 
 /* type */
-main>[class^=ch-] h2{font-size:clamp(2.2rem,1.4rem + 3.7cqw,4.6rem);line-height:1.05;font-weight:700;text-wrap:balance}
-html[data-lang=hi] main>[class^=ch-] h2{font-size:clamp(2rem,1.3rem + 3.2cqw,4rem);line-height:1.35}
-.ch-hero h1{color:#fff;font-size:clamp(2.4rem,11.6cqw,4.6rem);line-height:1.03;text-wrap:balance}
-html[data-lang=hi] .ch-hero h1{font-size:clamp(2.1rem,10cqw,4rem);line-height:1.36}
+main>[class^=ch-] h2{font-size:var(--text-h2);line-height:1.05;font-weight:700;text-wrap:balance}
+html[data-lang=hi] main>[class^=ch-] h2{font-size:var(--text-h2);line-height:1.35}
+.ch-hero h1{color:#fff;font-size:var(--text-h1);line-height:1.03;text-wrap:balance}
+html[data-lang=hi] .ch-hero h1{font-size:var(--text-h1);line-height:1.36}
 .ch-gold,.ch-gold:hover{color:var(--ink-g)}
 .ch-gold{background:var(--grain)}.ch-gold:hover,.ch-dark:hover{background:#fff}
 .ch-dark{background:var(--forest);color:#fff}.ch-dark:hover{color:var(--forest)}
-.ch-open{color:var(--ink-g);border-color:var(--ink-g)!important}.ch-open:hover{background:var(--ink-g);color:#fff}
+.ch-open{background:none;color:var(--ink-g);border-color:var(--ink-g)!important}.ch-open:hover{background:var(--ink-g);color:#fff}
 :is(.ch-hero,.ch-ans,.ch-start) :focus-visible{outline-color:#fff}
 
 main>[class^=ch-] :is(p:not(.ha-say,.ch-lead,.ch-cap),dd){text-wrap:pretty}
 
 /* a spoken line */
-.ch-said{list-style:none;padding:0;display:grid;gap:clamp(30px,3cqw,44px);font:500 clamp(1.55rem,1.1rem + 1.55cqw,2.5rem)/1.2 var(--head)}
-html[data-lang=hi] .ch-said{line-height:1.5;font-size:clamp(1.45rem,1.05rem + 1.35cqw,2.2rem)}
+.ch-said{list-style:none;padding:0;display:grid;gap:clamp(30px,3cqw,44px);font:500 var(--text-h3)/1.2 var(--head)}
+html[data-lang=hi] .ch-said{line-height:1.5;font-size:var(--text-h3)}
 .ch-said li{position:relative;justify-self:start;box-sizing:border-box;max-width:min(94%,var(--m,94%));padding:0 .3em .22em 0;border-bottom:var(--ln) solid var(--say);text-wrap:balance}
 html[data-lang=hi] .ch-said li{padding-bottom:.08em;max-width:min(94%,var(--mh,94%))}
 @media (min-width:700px) and (max-width:899px){html .ch-said li{max-width:94%!important}}
@@ -35,7 +35,7 @@ html[data-lang=hi] .ch-said li{padding-bottom:.08em;max-width:min(94%,var(--mh,9
 .ch-hero img{height:auto}
 .ch-hero-t{padding:26px var(--pad) 0;display:grid;gap:18px;align-content:start}
 .ch-hero p{color:var(--leafy)}
-main .ch-lead{font-size:clamp(1.3rem,1.75cqw,1.65rem);line-height:1.35;color:#fff;text-wrap:balance}html[data-lang=hi] main .ch-lead{line-height:1.6}
+main .ch-lead{font-size:var(--text-lead);line-height:1.35;color:#fff;text-wrap:balance}html[data-lang=hi] main .ch-lead{line-height:1.6}
 .ch-hero .ha-things{color:var(--sprig);padding-top:14px;--h:clamp(56px,6.6cqw,96px)}
 .ch-hero .ha-hen{--h:clamp(42px,4.4cqw,64px)}
 .ha-l11{left:0;right:var(--e);bottom:0;height:var(--turn)}
@@ -46,12 +46,12 @@ main .ch-lead{font-size:clamp(1.3rem,1.75cqw,1.65rem);line-height:1.35;color:#ff
  .ch-hero picture{grid-area:1/2;position:relative}
  .ch-hero img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 38%}
  .ch-hero-t{grid-area:1/1;padding:clamp(28px,3.6cqw,56px) 28px 0 var(--pad);display:flex;flex-direction:column}
- .ch-hero h1{font-size:clamp(2.9rem,4.75cqw,4.3rem)}html[data-lang=hi] .ch-hero h1{font-size:clamp(2.5rem,4.3cqw,4.4rem)}
+ .ch-hero h1{font-size:var(--text-h1)}html[data-lang=hi] .ch-hero h1{font-size:var(--text-h1)}
  .ch-hero .ha-things{margin-top:auto}
  .ch-hero .btn{padding-inline:1.25rem}
 }
 
-@media (min-width:1500px){.ch-hero{grid-template-columns:45cqw 55cqw}.ch-hero h1{font-size:4.6rem}html[data-lang=hi] .ch-hero h1{font-size:4rem}} /* the words start further in on wide screens, so they get a wider side */
+@media (min-width:1500px){.ch-hero{grid-template-columns:45cqw 55cqw}.ch-hero h1{font-size:var(--text-h1)}html[data-lang=hi] .ch-hero h1{font-size:var(--text-h1)}} /* the words start further in on wide screens, so they get a wider side */
 
 /* 2 two sides of one conversation */
 .ch-two{position:relative;display:grid;--thread:var(--forest)}
@@ -59,7 +59,7 @@ main .ch-lead{font-size:clamp(1.3rem,1.75cqw,1.65rem);line-height:1.35;color:#ff
 .ch-two h2{white-space:nowrap}
 .ch-two .ha-eg{margin-top:14px}
 .ch-ans{background:var(--moss);color:#fff;--bg:var(--moss);--say:var(--sprig)}
-.ch-ans h2{color:var(--leafy)}.ch-ans .ha-eg{color:#f3cf8a}
+.ch-ans h2{color:var(--leafy)}.ch-ans .ha-eg{color:var(--wheat)}
 .ch-ans .btn{margin-top:26px}
 .ch-com{background:var(--earth);color:var(--forest);--bg:var(--earth);--say:var(--forest)}
 .ch-two .ch-com{padding-bottom:calc(var(--drop) + 64px)}
@@ -71,7 +71,7 @@ main .ch-lead{font-size:clamp(1.3rem,1.75cqw,1.65rem);line-height:1.35;color:#ff
  .ch-rail{display:none}
  .ch-two .ch-ans{padding-right:clamp(24px,4cqw,60px);padding-bottom:calc(var(--drop) + 56px)}
  .ch-two .ch-com{padding-left:clamp(24px,4cqw,60px)}
- main .ch-two h2{font-size:clamp(3.2rem,6.7cqw,6.4rem)}html[data-lang=hi] main .ch-two h2{font-size:clamp(2.9rem,5.8cqw,5.6rem)}
+ main .ch-two h2{font-size:var(--text-h2)}html[data-lang=hi] main .ch-two h2{font-size:var(--text-h2)}
  .ha-l12{left:0}.ha-l13{--thread:var(--sprig)}
 }
 
@@ -84,16 +84,16 @@ main .ch-cap{margin:0;text-wrap:pretty;max-width:30em}
 .ch-look h2{order:-2}
 .ch-look img{position:relative;z-index:2;display:block;width:min(100%,330px);height:auto;justify-self:center}
 .ch-look dl{display:grid;gap:28px}
-.ch-look dt{text-wrap:balance;font:600 clamp(1.5rem,2cqw,1.85rem)/1.2 var(--head);padding-bottom:6px;border-bottom:var(--ln) solid var(--forest)}
+.ch-look dt{text-wrap:balance;font:600 var(--text-h3)/1.2 var(--head);padding-bottom:6px;border-bottom:var(--ln) solid var(--forest)}
 html[data-lang=hi] .ch-look dt{line-height:1.4;padding-bottom:2px}
-.ch-look dd{font-size:clamp(1.125rem,1.42cqw,1.3125rem);line-height:1.5;padding-top:10px}
+.ch-look dd{font-size:var(--text-body);line-height:1.5;padding-top:10px}
 html[data-lang=hi] .ch-look dd{line-height:1.7}
 @media (max-width:699px){.ch-look dl{order:-1}.ch-look .ch-cap{margin:6px 0 -8px}}
 @media (min-width:700px){.ch-look{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px clamp(36px,5cqw,60px);align-items:center}.ch-look :is(h2,.ch-cap){grid-column:1/-1}.ch-look .ch-cap{margin-bottom:14px}.ch-look img{width:100%;max-width:440px;align-self:end}.ch-look dl{align-self:stretch;align-content:space-between;padding-bottom:44px}}
 @media (min-width:1300px){
  .ch-look{--ph:clamp(400px,31cqw,460px);--lw:calc((100% - var(--ph))*.52);display:block;height:calc(var(--ph)*1.95)} /* the picture is 560 by 1092 */
- main .ch-look h2{font-size:clamp(2.9rem,4.1cqw,3.8rem);width:calc(var(--lw) - 24px)}html[data-lang=hi] main .ch-look h2{font-size:clamp(2.6rem,3.4cqw,3.1rem)}
- .ch-look .ch-cap{width:calc(var(--lw) - 44px);margin:20px 0 0;font-size:clamp(1.125rem,1.42cqw,1.3125rem);line-height:1.5}html[data-lang=hi] .ch-look .ch-cap{margin-top:12px}
+ main .ch-look h2{font-size:var(--text-h2);width:calc(var(--lw) - 24px)}html[data-lang=hi] main .ch-look h2{font-size:var(--text-h2)}
+ .ch-look .ch-cap{width:calc(var(--lw) - 44px);margin:20px 0 0;font-size:var(--text-body);line-height:1.5}html[data-lang=hi] .ch-look .ch-cap{margin-top:12px}
  .ch-look img{position:absolute;top:0;left:var(--lw);width:var(--ph);max-width:none}
  .ch-look dl{display:block;padding:0}
  .ch-look dl>div{position:absolute;box-sizing:border-box;height:0;border-top:var(--ln) solid var(--forest)}
@@ -130,21 +130,21 @@ html[data-lang=hi] .ch-look dd{line-height:1.7}
  .ch-fpo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 clamp(24px,3cqw,44px)}
  .ch-group{grid-area:1/1;width:min(770px,51cqw);margin:0;align-self:end;justify-self:end}
  .ch-fpo-t{grid-area:1/2;padding-bottom:clamp(44px,4.6cqw,72px)}
- main .ch-fpo h2{font-size:clamp(2.4rem,4.4cqw,4.2rem)}html[data-lang=hi] main .ch-fpo h2{font-size:clamp(2.3rem,3.8cqw,3.6rem)}
+ main .ch-fpo h2{font-size:var(--text-h2)}html[data-lang=hi] main .ch-fpo h2{font-size:var(--text-h2)}
 }
 
 /* 6 the stone platform: one long capstone, then courses of uneven stones, their joints drawn with the furrow's line. The gold stone is the warning about money. */
 .ch-stone{background:var(--forest);color:var(--forest);display:grid;gap:var(--ln);padding-bottom:var(--ln)}
 .ch-stone h2{background:var(--earth);padding:calc(var(--g)*2 + max(.45em,34px)) var(--pad) .34em}
-main>.ch-stone h2{font-size:clamp(2.4rem,1.2rem + 6cqw,6.8rem)}
-html[data-lang=hi] main>.ch-stone h2{font-size:clamp(2.2rem,1.1rem + 5cqw,5.8rem);padding-block:calc(var(--g)*2 + max(.42em,26px)) .14em}
+main>.ch-stone h2{font-size:var(--text-h2)}
+html[data-lang=hi] main>.ch-stone h2{font-size:var(--text-h2);padding-block:calc(var(--g)*2 + max(.42em,26px)) .14em}
 .ch-course{display:block;width:100%;height:clamp(34px,4cqw,58px);background:#a9d3a0;fill:none;stroke:var(--forest);stroke-width:3}
 .ch-course path{vector-effect:non-scaling-stroke}
 .ch-stone ul{list-style:none;padding:0;display:grid;gap:var(--ln)}
 .ch-stone li{padding:30px var(--pad) 34px;background:var(--earth)}
-.ch-stone h3{font-size:clamp(1.6rem,2.6cqw,2.3rem);line-height:1.15;font-weight:600;margin-bottom:.35em;text-wrap:balance}
+.ch-stone h3{font-size:var(--text-h3);line-height:1.15;font-weight:600;margin-bottom:.35em;text-wrap:balance}
 html[data-lang=hi] .ch-stone h3{line-height:1.4;margin-bottom:.2em}
-.ch-stone li p{max-width:30em;font-size:clamp(1.125rem,1.6cqw,1.45rem);line-height:1.5}html[data-lang=hi] .ch-stone li p{line-height:1.7}
+.ch-stone li p{max-width:30em;font-size:var(--text-lead);line-height:1.5}html[data-lang=hi] .ch-stone li p{line-height:1.7}
 .ch-stone .ch-s2,.ch-stone .ch-s3{background:#b5dbaa}
 .ch-stone .ch-s4{background:var(--grain);color:var(--ink-g)}
 @media (min-width:900px){
@@ -165,4 +165,4 @@ html[data-lang=hi] .ch-stone h3{line-height:1.4;margin-bottom:.2em}
 .ch-road .ha-sprout{--h:clamp(38px,4cqw,58px)}
 .ch-haat::after{content:"";display:block;height:var(--g);margin-top:var(--g);border:solid var(--ink-g);border-width:2px 0}
 @media (max-width:479px){.ch-cta{display:grid}.ch-road .ha-sack:nth-child(2),.ch-road .ha-sprout:nth-child(2){display:none}}
-@media (min-width:900px){.ch-haat-t{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:48px}main .ch-haat h2{font-size:clamp(2.6rem,4.7cqw,4.3rem)}html[data-lang=hi] main .ch-haat h2{font-size:clamp(2.3rem,4cqw,3.7rem)}.ch-haat-w{padding-top:10px}}
+@media (min-width:900px){.ch-haat-t{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:48px}main .ch-haat h2{font-size:var(--text-h2)}html[data-lang=hi] main .ch-haat h2{font-size:var(--text-h2)}.ch-haat-w{padding-top:10px}}

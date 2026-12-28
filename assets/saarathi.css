@@ -8,15 +8,15 @@
 .sa-lead{display:grid;gap:24px;align-content:start}
 .sa-lead .ha-say{text-wrap:pretty}
 .sa-setup{background:var(--moss);padding:22px 24px 24px;display:grid;gap:12px;align-content:start}
-.sa-setup b{color:#f3cf8a;font-weight:600}
-.sa-setup a{display:flex;align-items:center;min-height:48px;width:max-content;max-width:100%;font:700 clamp(1.6rem,2.3vw,2rem)/1.2 var(--head);color:#fff;text-decoration-thickness:2px;text-underline-offset:5px}
+.sa-setup b{color:var(--wheat);font-weight:600}
+.sa-setup a{display:flex;align-items:center;min-height:48px;width:max-content;max-width:100%;font:700 var(--text-h3)/1.2 var(--head);color:#fff;text-decoration-thickness:2px;text-underline-offset:5px}
 @container (min-width:600px) and (max-width:899px){.sa-setup{grid-template-columns:1.1fr 1fr;gap:12px 36px;padding:26px 30px 28px}}
 @container (min-width:900px){.sa-soil{grid-template-columns:minmax(0,1fr) 400px}}
 :is(.sa-soil,.sa-map-h,.sa-two,.sa-on) :focus-visible{outline-color:#fff}
 
 /* headings of this page */
-main :is(.sa-map,.sa-two,.sa-ai,.sa-faq,.sa-ex,.sa-on) h2{font-size:clamp(2.2rem,5cqw,4.4rem);line-height:1.06;font-weight:700;text-wrap:balance}
-html[data-lang=hi] main :is(.sa-map,.sa-two,.sa-ai,.sa-faq,.sa-ex,.sa-on) h2{font-size:clamp(2rem,4.4cqw,3.8rem);line-height:1.38}
+main :is(.sa-map,.sa-two,.sa-ai,.sa-faq,.sa-ex,.sa-on) h2{font-size:var(--text-h2);line-height:1.06;font-weight:700;text-wrap:balance}
+html[data-lang=hi] main :is(.sa-map,.sa-two,.sa-ai,.sa-faq,.sa-ex,.sa-on) h2{font-size:var(--text-h2);line-height:1.38}
 
 /* 2 the five subjects: five plots of one field, seen from above */
 .sa-map{background:var(--forest);color:#fff;--thread:var(--sprig)}
@@ -40,13 +40,13 @@ main .sa-map-h p{text-wrap:balance}
 #business{--plot:var(--grain);--row:#cf9a37;--dir:12deg}
 #finance{--plot:var(--leafy);--row:#b9dcae;--dir:104deg}
 #technology{--plot:var(--moss);--row:#1d7257;--dir:-14deg;color:#fff}
-#projects{--plot:var(--sprig);--row:#86b97c;--dir:82deg}
+#projects{--plot:color-mix(in srgb,var(--mint) 74%,var(--green));--row:#86b97c;--dir:82deg}
 .sa-nm{display:flex;align-items:center;gap:16px}
 .sa-nm svg{flex:none;width:72px;height:72px}
-.sa-nm h3{font-size:clamp(1.9rem,2.9cqw,2.7rem);line-height:1.08;font-weight:700}
+.sa-nm h3{font-size:var(--text-h3);line-height:1.08;font-weight:700}
 html[data-lang=hi] .sa-nm h3{line-height:1.35}
 .sa-plots>li>p{margin-top:12px;max-width:34ch}
-.sa-plots ul{list-style:none;padding:0;margin-top:20px;display:grid;gap:14px;font-size:clamp(1.35rem,3cqw,1.75rem);font-weight:600;line-height:1.32}
+.sa-plots ul{list-style:none;padding:0;margin-top:20px;display:grid;gap:14px;font-size:var(--text-lead);font-weight:600;line-height:1.32}
 html[data-lang=hi] .sa-plots ul{line-height:1.5}
 .sa-plots ul li{text-wrap:balance}
 .sa-plots>.sa-bund{display:none}
@@ -57,8 +57,8 @@ html[data-lang=hi] .sa-plots ul{line-height:1.5}
  .sa-plots>li>ul{grid-area:1/2/3/3;margin-top:8px;align-content:start;gap:18px}
 }
 @container (min-width:1000px){
- .sa-plots ul{font-size:clamp(1.3rem,1.85cqw,1.7rem)}
- .sa-plots>:is(#farm,#technology,#projects)>ul{font-size:clamp(1.5rem,2.2cqw,2.05rem);gap:18px;margin-top:26px}
+ .sa-plots ul{font-size:var(--text-lead)}
+ .sa-plots>:is(#farm,#technology,#projects)>ul{font-size:var(--text-lead);gap:18px;margin-top:26px}
  /* the rows of each plot fade out behind its words */
  #farm{--clear:radial-gradient(ellipse 34% 34% at 19% 17%,var(--plot) 72%,transparent)}
  #business{--clear:radial-gradient(ellipse 19% 42% at 54% 20%,var(--plot) 72%,transparent)}
@@ -70,7 +70,7 @@ html[data-lang=hi] .sa-plots ul{line-height:1.5}
  .sa-plots>li::before,.sa-plots>li:first-child::before,.sa-plots>li:nth-child(5)::before{inset:0}
  .sa-plots>li:nth-child(n+2):nth-child(-n+5)::after{display:none}
  #farm{grid-area:1/1/2/38;padding-left:var(--pad)}
- #business{grid-area:1/44/2/67}#business>p{max-width:min(34ch,21cqw)}#business>ul{font-size:clamp(1.25rem,1.8cqw,1.7rem)}#business h3{font-size:clamp(1.8rem,2.65cqw,2.45rem)}
+ #business{grid-area:1/44/2/67}#business>p{max-width:min(34ch,21cqw)}#business>ul{font-size:var(--text-lead)}#business h3{font-size:var(--text-h3)}
  #finance{grid-area:1/73/2/101;padding-right:var(--e)}
  #technology{grid-area:2/1/3/42;padding-left:var(--pad)}
  #projects{grid-area:2/50/3/101;padding-right:var(--pad)}
@@ -95,13 +95,13 @@ html[data-lang=hi] .sa-plots ul{line-height:1.5}
 .sa-thread{position:relative;z-index:2;color:var(--ink-g);display:grid;margin:-26px calc(var(--e) + 14px - var(--pad)) 0 calc(var(--pad)*-1)}
 .sa-thread>div{padding:26px 26px 30px var(--pad);display:grid;gap:8px;align-content:start}
 .sa-q{background:var(--grain)}
-main .sa-big{font:700 clamp(1.9rem,4.1cqw,3.5rem)/1.1 var(--head);text-wrap:balance}
+main .sa-big{font:700 var(--text-h2)/1.1 var(--head);text-wrap:balance}
 html[data-lang=hi] main .sa-big{line-height:1.4}
 .sa-a1{background:var(--leafy)}
 .sa-a2{background:var(--earth)}
 main .sa-by{display:flex;flex-wrap:wrap;gap:0 14px;font-weight:700}
 main .sa-ok{font-weight:600;color:var(--moss)}
-main .sa-a2>p:last-child{font-size:clamp(1.2rem,1.6cqw,1.45rem);line-height:1.5;text-wrap:balance}
+main .sa-a2>p:last-child{font-size:var(--text-lead);line-height:1.5;text-wrap:balance}
 html[data-lang=hi] main .sa-a2>p:last-child{line-height:1.7}
 .sa-first{padding-top:26px;color:var(--leafy)}
 .sa-row{color:var(--sprig);--h:clamp(44px,5vw,70px);padding-top:26px}
@@ -122,22 +122,22 @@ html[data-lang=hi] main .sa-a2>p:last-child{line-height:1.7}
 /* 4 Ask aiKisaan: on the wide page the furrow is the border between what the helper does and what a person does */
 .sa-ai{position:relative;background:var(--leafy);color:var(--forest);--thread:var(--forest);--drop:clamp(48px,5vw,72px)}
 .sa-can{padding:clamp(44px,5vw,72px) var(--pad) 40px;display:grid;gap:14px;justify-items:start}
-main .sa-soon{background:var(--forest);color:#f3cf8a;font-weight:600;font-size:1.125rem;line-height:1.5;padding:4px 14px}
-.sa-ai h3{font-size:clamp(1.5rem,2.3cqw,2.1rem);line-height:1.2}
+main .sa-soon{background:var(--forest);color:var(--wheat);font-weight:600;font-size:var(--text-body);line-height:1.5;padding:4px 14px}
+.sa-ai h3{font-size:var(--text-h3);line-height:1.2}
 html[data-lang=hi] .sa-ai h3{line-height:1.4}
 .sa-can h3{margin-top:16px}
 .sa-ai ul{list-style:none;padding:0;display:grid;width:100%}
-.sa-can li{font-size:clamp(1.1875rem,1.75cqw,1.55rem);line-height:1.5;padding:14px 0;border-top:2px solid var(--sprig)}
+.sa-can li{font-size:var(--text-lead);line-height:1.5;padding:14px 0;border-top:2px solid var(--sprig)}
 .sa-person{position:relative;z-index:2;background:var(--grain);color:var(--ink-g);margin-right:calc(var(--e) + 14px);padding:34px 26px 40px var(--pad);display:grid;gap:16px;align-content:start}
-.sa-person li{font:600 clamp(1.5rem,2.5cqw,2.2rem)/1.2 var(--head);padding:14px 0;border-top:2px solid var(--ink-g);text-wrap:balance}
+.sa-person li{font:600 var(--text-h3)/1.2 var(--head);padding:14px 0;border-top:2px solid var(--ink-g);text-wrap:balance}
 html[data-lang=hi] .sa-person li{line-height:1.45}
 .sa-person p{max-width:40ch}
 .ha-ls5{border-width:0 var(--ln) 0 0;border-radius:0;right:var(--e);left:auto;width:0;top:0;bottom:0}
 .ha-ls5::before,.ha-ls5::after,.ha-ls6{display:none}
 @container (min-width:900px){
  .sa-ai{display:grid;grid-template-columns:calc(50% - 41px) minmax(0,1fr);background:linear-gradient(90deg,var(--leafy) calc(50% - 41px),var(--grain) 0)}
- main .sa-ai #aiH{font-size:clamp(2.2rem,3.9cqw,3.6rem)}html[data-lang=hi] main .sa-ai #aiH{font-size:clamp(2rem,3.5cqw,3.2rem)}
- .sa-person li{font-size:clamp(1.9rem,3cqw,2.8rem);padding:18px 0}
+ main .sa-ai #aiH{font-size:var(--text-h2)}html[data-lang=hi] main .sa-ai #aiH{font-size:var(--text-h2)}
+ .sa-person li{font-size:var(--text-h3);padding:18px 0}
  .sa-can{padding:76px 50px calc(var(--drop) + 60px) var(--pad)}
  .sa-person{margin:0;padding:76px var(--pad) calc(var(--drop) + 60px) clamp(56px,6cqw,84px);background:none}
  .ha-ls5{border-width:0 0 var(--ln) var(--ln);border-bottom-left-radius:var(--r);width:auto;left:calc(50% - 40px - var(--ln));right:40%;bottom:var(--drop)}
@@ -152,12 +152,12 @@ html[data-lang=hi] .sa-person li{line-height:1.45}
 .sa-faq h2{color:var(--forest)}
 main .sa-faq .faq{max-width:none;gap:0;border-bottom:var(--ln) solid var(--forest)}
 main .sa-faq .faq details.dd{border:0;border-top:var(--ln) solid var(--forest);border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
-main .sa-faq .faq details.dd>summary{padding:20px 0;min-height:64px;font:600 clamp(1.3rem,2cqw,1.8rem)/1.3 var(--head);gap:20px}
+main .sa-faq .faq details.dd>summary{padding:20px 0;min-height:64px;font:600 var(--text-h3)/1.3 var(--head);gap:20px}
 html[data-lang=hi] main .sa-faq .faq details.dd>summary{line-height:1.5}
 main .sa-faq .faq details.dd>summary>*{text-wrap:balance}
 main .sa-faq .faq details.dd>summary::after{color:var(--forest);font:500 2.6rem/1 var(--head)}
 main .sa-faq .faq details.dd>summary:hover{color:var(--moss);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
-main .sa-faq .faq .qmeta{font:500 1.0625rem/1.5 var(--body);color:var(--moss);margin-top:2px}
+main .sa-faq .faq .qmeta{font:500 var(--text-body)/1.5 var(--body);color:var(--moss);margin-top:2px}
 main .sa-faq .faq details.dd p{padding:0 0 18px;max-width:68ch;color:var(--ink-g)}
 @container (min-width:900px){.sa-faq-h{grid-template-columns:1.5fr 1fr;align-items:end}}
 
@@ -168,18 +168,18 @@ main .sa-faq .faq details.dd p{padding:0 0 18px;max-width:68ch;color:var(--ink-g
 .sa-who{position:relative;z-index:2;display:flex;align-items:flex-end;gap:18px;padding-top:6px}
 .sa-who img{flex:none;width:clamp(124px,35cqw,250px);height:auto}
 .sa-who>div{padding-bottom:16px;display:grid;gap:4px}
-.sa-who h3{font-size:clamp(1.55rem,2.8cqw,2.5rem);line-height:1.08}
+.sa-who h3{font-size:var(--text-h3);line-height:1.08}
 html[data-lang=hi] .sa-who h3{line-height:1.35}
 main .sa-who p{line-height:1.4}
 .sa-more{padding:clamp(30px,3vw,44px) 0 40px;display:grid;gap:8px;align-content:start}
-.sa-more>p{font-size:clamp(1.2rem,1.7cqw,1.5rem);line-height:1.45}
-.sa-more summary{cursor:pointer;display:inline-flex;align-items:center;min-height:52px;font-weight:700;font-size:1.1875rem;list-style:none}
+.sa-more>p{font-size:var(--text-lead);line-height:1.45}
+.sa-more summary{cursor:pointer;display:inline-flex;align-items:center;min-height:52px;font-weight:700;font-size:var(--text-h3);list-style:none}
 .sa-more summary>span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 .sa-more summary::-webkit-details-marker{display:none}
 .sa-more summary::after{content:"+";font:500 2rem/1 var(--head);margin-left:12px;display:inline-block}
 .sa-more details[open] summary::after{content:"−"}
 .sa-more details>p{padding:8px 0 16px}
-.sa-more dl{display:grid;gap:0;font-size:1.0625rem;line-height:1.55}
+.sa-more dl{display:grid;gap:0;font-size:var(--text-body);line-height:1.55}
 html[data-lang=hi] .sa-more dl{line-height:1.75}
 .sa-more dt{font-weight:700;border-top:2px solid var(--sprig);padding-top:10px}
 .sa-more dd{padding-bottom:12px}
@@ -210,8 +210,8 @@ html[data-lang=hi] .sa-more dl{line-height:1.75}
 .sa-on .ha-cta{padding-top:6px;align-content:start;align-items:start}
 @container (min-width:900px){
  .sa-on-t{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:24px clamp(48px,6cqw,90px)}
- .sa-on-t #onH{grid-row:1/3;font-size:clamp(3rem,6cqw,5.4rem)}html[data-lang=hi] .sa-on-t #onH{font-size:clamp(2.6rem,5cqw,4.6rem)}
- .sa-on-t p{padding-top:12px;font-size:clamp(1.2rem,1.7cqw,1.5rem);line-height:1.5}
+ .sa-on-t #onH{grid-row:1/3;font-size:var(--text-h2)}html[data-lang=hi] .sa-on-t #onH{font-size:var(--text-h2)}
+ .sa-on-t p{padding-top:12px;font-size:var(--text-lead);line-height:1.5}
 }
 .sa-tea{position:relative;display:flex;align-items:flex-end;justify-content:flex-end;gap:clamp(20px,3cqw,40px);color:var(--sprig);padding-top:34px}
 .sa-tea .ha-kettle{--h:clamp(88px,11cqw,160px)}.sa-tea .ha-hen{--h:clamp(50px,6cqw,88px)}
