@@ -19,7 +19,9 @@
 .p-foot li>a,.p-foot li>span:not(.ext){display:inline-flex;align-items:center;min-height:48px;min-width:48px;padding:4px 0;line-height:1.35}
 .p-cols{gap:28px 20px;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}
 .p-fbrand{grid-column:1/-1}
-@media (max-width:479px){.p-top .wrap,.p-foot .wrap{margin-inline:20px}.p-bar{gap:4px}.p-top .seg button{padding:0 .55rem}}
+.p-top .p-logo{margin-left:-4px} /* the leaf, not its tap area, stands on the page edge */
+@media (max-width:359px){.p-top .wrap,.p-foot .wrap{margin-inline:20px}}
+@media (max-width:479px){.p-bar{gap:4px}.p-top .seg button{padding:0 .55rem}}
 @media (min-width:700px){.p-cols{grid-template-columns:repeat(4,auto);justify-content:space-between}}
 @media (min-width:1000px){.p-cols{grid-template-columns:1.6fr repeat(4,1fr);justify-content:normal}.p-fbrand{grid-column:auto}}
 
