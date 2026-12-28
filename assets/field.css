@@ -9,12 +9,12 @@
 .p-top .wrap,.p-foot .wrap{width:auto;margin-inline:var(--pad)}
 .p-top :is(.p-join,.p-logo,.p-nav a),.p-top .p-ibtn{min-height:48px;min-width:48px}
 .p-top .seg{padding:2px}
-.p-top .seg button{min-height:48px;min-width:48px;font-size:1rem;padding:0 .75rem}
+.p-top .seg button{min-height:48px;min-width:48px;font-size:var(--text-body);padding:0 .75rem}
 .p-top .seg button[aria-pressed=true]{background:var(--forest);color:#fff}
 .p-foot{background:var(--forest)}
 .p-foot :focus-visible{outline-color:#fff}
 .p-fbrand p,.p-legal{color:var(--leafy)}
-.p-legal{font-size:1rem}
+.p-legal{font-size:var(--text-body)}
 .p-foot ul{gap:0}
 .p-foot li>a,.p-foot li>span:not(.ext){display:inline-flex;align-items:center;min-height:48px;min-width:48px;padding:4px 0;line-height:1.35}
 .p-cols{gap:28px 20px;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}

@@ -53,7 +53,7 @@ html[data-lang=hi] .ht-hero h1{line-height:1.36;font-size:var(--text-h1)}
  .ht-hero picture{grid-area:1/2;height:auto;min-height:clamp(500px,40cqw,680px);position:relative}.ht-hero img{position:absolute;inset:0;object-position:9% 60%}
  .ht-hero-t{grid-area:1/1;padding:28px 0 28px var(--pad);width:calc(var(--pad) + var(--col))}
  .ht-hero h1{font-size:var(--text-h1)}html[data-lang=hi] .ht-hero h1{font-size:var(--text-h1)}
- .ht-hero-t .btn{padding-inline:1.3rem;min-height:52px;font-size:1.0625rem}
+ .ht-hero-t .btn{padding-inline:1.3rem;min-height:52px;font-size:var(--text-body)}
  .ht-row{grid-column:1/-1}}
 @media (min-width:1340px){.ht-hero picture{min-height:max(500px,calc((100cqw - var(--pad) - var(--col) - clamp(24px,2.8cqw,44px))*.5625))}}
 @media (min-width:1200px) and (max-width:1339px){.ht-hero picture{min-height:max(500px,calc((100cqw - var(--pad) - var(--col) - clamp(24px,2.8cqw,44px))*.653))}} /* crop ends between two people, not through the stall keeper */
