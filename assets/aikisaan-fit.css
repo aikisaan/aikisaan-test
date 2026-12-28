@@ -47,3 +47,7 @@ main :is(input:not([type=checkbox]):not([type=radio]),select,textarea){border-co
 .chk label span span{border:0;padding:0;background:none}
 /* typing boxes stay at 16px: below that, iPhones zoom the page in when a box is tapped */
 #main :is(input,select,textarea){font-size:16px}
+/* Login/Signup button: person, words, "opens elsewhere" mark */
+.p-top .p-join,.p-menu .btn{gap:8px;align-items:center}
+.p-top .p-join .p-ico,.p-menu .btn .p-ico{width:20px;height:20px;flex:none;fill:none;color:inherit;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (min-width:900px) and (max-width:1040px){.p-top .p-nav a{padding:0 9px}.p-top .p-join{padding-inline:.8rem}}
