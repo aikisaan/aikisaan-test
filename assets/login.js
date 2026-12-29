@@ -88,7 +88,7 @@
     job.then(enter).then(function () { out.innerHTML = ''; }, function (e) { out.innerHTML = SAY[e.why] || SAY.other; }).then(function () { go.disabled = false; });
   }
   box.querySelector('[data-out]').addEventListener('click', function () {
-    var s = saved(); sessionStorage.removeItem(KEY); view(); el('tab-login').focus();
+    var s = saved(); sessionStorage.removeItem(KEY); view(); show('login', true);
     if (s) call('GlobalSignOut', { AccessToken: s.token }).catch(function () {});
   });
   [].forEach.call(box.querySelectorAll('[data-show]'), function (b) {
