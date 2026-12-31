@@ -48,7 +48,7 @@ main .ht-hero-t>.ht-tag{font-weight:700;color:var(--wheat)}
 .ht-trade .ha-i{--h:46px}.ht-trade .ht-things{gap:8px}.ht-trade .ht-sprayer,.ht-trade .ht-basket{display:none}
 @container (min-width:700px){.ht-trade ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 0}
  .ht-trade li{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;gap:0;align-items:start;padding:0;border:0}
- .ht-trade .ha-i{--h:clamp(66px,6.4cqw,88px)}.ht-trade .ht-things{gap:18px;align-self:end}.ht-trade .ht-sprayer{display:block}.ht-trade .ht-basket{display:block;--h:clamp(44px,4.4cqw,60px)}
+ .ht-trade .ha-i{--h:clamp(66px,6.4cqw,88px)}.ht-trade .ht-things{gap:18px;align-self:end}.ht-trade .ha-sprout+.ha-sprout{display:none}.ht-trade .ht-sprayer{display:block}.ht-trade .ht-basket{display:block;--h:clamp(44px,4.4cqw,60px)}
  .ht-trade li>div{position:relative;padding:28px 26px 0 0}
  .ht-trade li>div::before{content:"";position:absolute;top:0;left:-50cqw;right:-50cqw;height:16px;background:linear-gradient(var(--thread),var(--thread)) 0 0/100% var(--ln) no-repeat,linear-gradient(var(--thread),var(--thread)) 0 8px/100% 2px no-repeat,linear-gradient(var(--thread),var(--thread)) 0 14px/100% 2px no-repeat;pointer-events:none}}
 @container (min-width:1100px){.ht-trade ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
