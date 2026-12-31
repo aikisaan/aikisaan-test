@@ -10,7 +10,7 @@ html[data-lang=hi] :is(.ht-who,.ht-trade,.ht-how,.ht-why) h3{line-height:1.5}
 :is(.ht-trade,.ht-end) :focus-visible{outline-color:#fff}
 @media (max-width:479px){main .ha-cta{width:100%}}
 
-/* 1 hero: the words stand under the picture; from 1000px they stand on the bare wood at its left */
+/* 1 hero: the words stand under the picture; from 1000px they stand on its shaded left side */
 .ht-hero{position:relative;background:var(--forest);color:#fff}
 .ht-hero :focus-visible{outline-color:#fff}
 .ht-hero :is(picture,img){display:block;width:100%}
@@ -21,11 +21,12 @@ html[data-lang=hi] .ht-hero h1{line-height:1.4}
 main .ht-hero-t>p{font-size:var(--text-lead);text-wrap:balance}
 main .ht-hero-t>.ht-tag{font-weight:700;color:var(--wheat)}
 .ht-hero .ha-cta{padding-top:8px}
-@media (min-width:700px){.ht-hero picture{height:50cqw;overflow:hidden}.ht-hero img{height:100%;object-fit:cover}}
+@media (min-width:700px){.ht-hero picture{height:50cqw;overflow:hidden}.ht-hero img{height:100%;object-fit:cover;object-position:50% 70%}}
 @media (min-width:1000px){.ht-hero{display:grid;grid-template-columns:minmax(0,1fr)}
- .ht-hero picture{grid-area:1/1;height:auto;min-height:clamp(440px,40cqw,720px);position:relative}.ht-hero img{position:absolute;inset:0;object-position:0 50%}
- .ht-hero picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(0,0,0,.36) 28%,transparent 44%)}
+ .ht-hero picture{grid-area:1/1;height:auto;min-height:clamp(440px,40cqw,720px);position:relative}.ht-hero img{position:absolute;inset:0;object-position:50% 72%}
+ .ht-hero picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,28,14,.88),rgba(6,28,14,.78) 28%,transparent 58%)}
  .ht-hero-t{grid-area:1/1;position:relative;width:calc(var(--pad) + 30cqw);padding:28px 0 28px var(--pad)}
+ main .ht-hero-t>p{max-width:17em} /* the words stay on the dark side */
  .ht-hero .ha-cta .btn{padding-inline:1.2rem}}
 
 /* 2 who it is for: four cards */
