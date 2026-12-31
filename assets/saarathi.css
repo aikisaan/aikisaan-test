@@ -7,45 +7,48 @@
 main :is(.sa-map,.sa-two,.sa-ai,.sa-faq,.sa-ex,.sa-on) h2{font-size:var(--text-h2);line-height:1.06;font-weight:700;text-wrap:balance}
 html[data-lang=hi] main :is(.sa-map,.sa-two,.sa-ai,.sa-faq,.sa-ex,.sa-on) h2{font-size:var(--text-h2);line-height:1.38}
 
-/* 2 the five subjects: five plots of one field, seen from above */
-.sa-map{background:var(--forest);color:#fff;--thread:var(--sprig)}
-.sa-map-h{position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px;padding:0 var(--pad)}
-.sa-map-h>div{padding:clamp(20px,2.4vw,36px) 0 clamp(26px,2.6vw,38px);display:grid;gap:12px;max-width:52rem}
-@container (max-width:759px){.sa-map-h{flex-direction:column;align-items:flex-start;gap:0}.sa-map-h>div{padding-bottom:22px}}
-.sa-map-h p{color:var(--leafy);max-width:44ch}
-main .sa-map-h p{text-wrap:balance}
-:is(.sa-map-h,.sa-two-h,.sa-can,.sa-faq-h,.sa-ex-h,.sa-on-t)>p,.sa-map-h p,.sa-plots>li>p{text-wrap:pretty}
-.sa-map-h .ha-things{--h:clamp(56px,6.4vw,92px);color:var(--sprig);padding-right:var(--r)}
-.ha-ls3{left:0;right:var(--e);top:0;bottom:0}
-.ha-ls3::before,.ha-ls3::after{height:auto;top:60%}
-.sa-plots{list-style:none;padding:0;position:relative;color:var(--ink-g);margin-top:clamp(20px,2.4vw,34px)}
-.sa-plots>li{position:relative;padding:38px var(--pad) 46px;scroll-margin-top:76px}
-.sa-plots>li>*{position:relative;z-index:1}
-.sa-plots>li::before{content:"";position:absolute;inset:0 0 -22px;background:var(--clear,linear-gradient(var(--plot) calc(100% - 84px),transparent calc(100% - 20px))),repeating-linear-gradient(var(--dir),var(--row) 0 2px,transparent 2px 22px) var(--plot);clip-path:polygon(0 0,100% 22px,100% 100%,0 calc(100% - 22px))}
-.sa-plots>li:first-child::before{clip-path:polygon(0 0,100% 0,100% 100%,0 calc(100% - 22px))}
-.sa-plots>li:nth-child(5)::before{bottom:0;clip-path:polygon(0 0,100% 22px,100% 100%,0 100%)}
-.sa-plots>li:nth-child(n+2):nth-child(-n+5)::after{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(to top right,transparent calc(50% - 1.5px),var(--forest) calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1.5px))}
-#farm{--plot:var(--earth);--row:#9fca91;--dir:78deg}
-#business{--plot:var(--grain);--row:#cf9a37;--dir:12deg}
-#finance{--plot:var(--leafy);--row:#b9dcae;--dir:104deg}
-#technology{--plot:var(--moss);--row:#1d7257;--dir:-14deg;color:#fff}
-#projects{--plot:color-mix(in srgb,var(--mint) 74%,var(--green));--row:#86b97c;--dir:82deg}
-.sa-nm{display:flex;align-items:center;gap:16px}
-.sa-nm svg{flex:none;width:72px;height:72px}
-.sa-nm h3{font-size:var(--text-h3);line-height:1.08;font-weight:700}
-html[data-lang=hi] .sa-nm h3{line-height:1.35}
-.sa-plots>.sa-bund{display:none}
-.sa-go{display:flex;align-items:center;gap:20px;color:inherit;text-decoration:none;min-height:96px}
-.sa-go svg{flex:none;width:92px;height:92px;transition:transform .2s}
-.sa-gt{display:grid;gap:4px;line-height:1.5}
-.sa-gt b{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;padding-top:4px}
-.sa-go h3{font-size:var(--text-h3);line-height:1.25;font-weight:700}
-html[data-lang=hi] .sa-go h3{line-height:1.4}
-.sa-go:hover svg{transform:scale(1.07)}.sa-go:hover b{text-decoration-thickness:4px}
-.sa-plots .sa-go:focus-visible{outline:3px solid currentColor;outline-offset:8px}
-@media (prefers-reduced-motion:reduce){.sa-go svg{transition:none}}
-/* five experts inside each subject, and More for the rest */
-.sa-few{list-style:none;padding:0;margin-top:14px;display:grid;max-width:420px}
+/* 2 the five subjects, set along the furrow like the story on Home */
+.sa-map{background:var(--forest);color:#fff;scroll-margin-top:68px}
+.sa-map-h{position:relative;--thread:var(--sprig);--turn:clamp(44px,5vw,72px);padding:clamp(20px,2.4vw,34px) 0 var(--turn)}
+main .sa-map .sa-map-h h2,html[data-lang=hi] main .sa-map .sa-map-h h2{font-size:var(--text-h1)}
+.sa-map-h p{color:var(--leafy);text-wrap:pretty}
+.sa-map-h p a{color:#fff;font-weight:600;white-space:nowrap;text-underline-offset:4px}
+.sf-row,.sf-all,.sf-t ul,.sa-few{list-style:none;padding:0}
+.sf-row{display:flex;flex-wrap:wrap;gap:0 24px;padding:16px calc(var(--pad) + 6px) 8px var(--pad)}
+.sf-row a{display:inline-flex;align-items:center;min-height:48px;color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:var(--sprig);text-underline-offset:5px}
+.sf-row a:hover{text-decoration-color:#fff;text-decoration-thickness:3px}
+.sf-row li{display:flex}
+.sf-row .ha-i{display:none}
+@container (min-width:900px){
+ .sf-row{flex-wrap:nowrap;justify-content:space-between;align-items:flex-end;gap:20px;padding:22px calc(var(--pad) + var(--r)*.5) 0 var(--pad)}
+ .sf-row a{align-items:flex-end;gap:14px;--h:clamp(50px,5cqw,74px);line-height:1.35}
+ .sf-row a span{padding-bottom:12px;max-width:11ch}
+ .sf-row .ha-i{display:block;color:var(--sprig)}
+}
+
+.sf{position:relative;--drop:clamp(48px,5vw,72px);padding:clamp(24px,2.6vw,40px) var(--pad) var(--drop);scroll-margin-top:68px;--thread:var(--sprig);background:var(--forest);--board:var(--moss);--on:#fff;--rule:color-mix(in srgb,var(--sprig) 55%,transparent);--btn:var(--grain);--onbtn:var(--ink-g)}
+.sf-b{background:var(--leafy);color:var(--forest);--thread:var(--forest);--board:var(--forest);--btn:var(--forest);--onbtn:#fff}
+#business{--board:var(--grain);--on:var(--ink-g);--rule:color-mix(in srgb,var(--ink-g) 45%,transparent)}
+#finance{--board:var(--leafy);--on:var(--forest);--rule:var(--sprig)}
+#projects{background:var(--moss);--board:var(--grain);--on:var(--ink-g);--rule:color-mix(in srgb,var(--ink-g) 45%,transparent)}
+.sf :focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.ha-lsf{left:0;right:var(--e);top:0;bottom:var(--drop)}
+.sf-h{display:grid;gap:10px;padding-bottom:22px;position:relative;z-index:2}
+.sf-a .ha-name{color:var(--leafy)}
+.sa-go{color:inherit;text-decoration:none}.sa-go:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.sf-pic{position:relative;z-index:2;display:block;width:calc(100% + var(--pad)*2);max-width:none;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% var(--y,30%);margin-left:calc(var(--pad)*-1)}
+#farm{--y:16%}#technology{--y:22%}#finance{--y:62%}#business{--y:60%}#projects{--y:66%}
+.sf-t{position:relative;z-index:3;background:var(--board);color:var(--on);padding:24px 26px 28px var(--pad)}
+.sf-a .sf-t{margin:-26px calc(var(--e) + 14px - var(--pad)) 0 calc(var(--pad)*-1)}
+.sf-b .sf-t{margin:-26px calc(var(--pad)*-1) 0 calc(var(--e) + 14px - var(--pad));padding:24px var(--pad) 28px calc(var(--pad) - var(--e) - 14px + 10px)}
+.sf-t h4{margin:0;font:700 var(--text-h3)/1.35 var(--head)}
+.sf-t ul+h4{margin-top:22px}
+.sf-t ul{margin-top:6px}
+.sf-t li{padding:7px 0;line-height:1.45;border-bottom:1px solid var(--rule)}
+html[data-lang=hi] .sf-t li{line-height:1.6}
+main .sf-t .ha-q{font-weight:400;margin-top:8px}
+.sf-p{position:relative;z-index:2;display:grid;gap:14px;justify-items:start;padding-top:22px}
+.sa-few{display:grid;width:100%}
 .sa-few a{display:flex;gap:14px;align-items:center;padding:10px 0;color:inherit;text-decoration:none}
 .sa-face{flex:none;width:60px;height:60px;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:#fff;color:var(--forest);font-size:var(--text-lead);font-weight:700;border:2px solid var(--forest)}
 .sa-who{display:grid;line-height:1.4;min-width:0}
@@ -53,39 +56,28 @@ html[data-lang=hi] .sa-who{line-height:1.6}
 .sa-at{font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .sa-at .ext{margin-left:.3em}
 .sa-few a:hover .sa-at{text-decoration-thickness:3px}
-.sa-plots :is(.sa-few a,.sa-more-b):focus-visible{outline:3px solid currentColor;outline-offset:4px}
-main .sa-more-b{margin-top:14px;background:var(--forest);border-color:var(--forest);color:#fff}
+main .sa-more-b{background:var(--btn);border-color:var(--btn);color:var(--onbtn)}
 main .sa-more-b:hover{background:#fff;border-color:#fff;color:var(--forest)}
-#technology .sa-more-b{background:var(--grain);border-color:var(--grain);color:var(--ink-g)}
-@container (min-width:600px) and (max-width:999px){.sa-few{grid-template-columns:1fr 1fr;gap:0 32px;max-width:none}}
-.sa-plots>li{padding-block:34px 40px}
-@container (max-width:999px){.sa-plots>#projects{padding-bottom:64px}}
-@container (min-width:1000px){
- /* the rows of each plot fade out behind its words */
- :is(#farm,#business,#finance){--clear:linear-gradient(var(--plot) 43%,transparent 50%)}
- :is(#technology,#projects){--clear:linear-gradient(var(--plot) 93%,transparent)}
- .sa-few{max-width:330px}#projects .sa-few{grid-template-columns:1fr 1fr;gap:0 40px;max-width:760px}
- .sa-plots{display:grid;grid-template-columns:repeat(100,1fr);grid-template-rows:1fr 1fr}
- .sa-plots>li,.sa-plots>li:first-child{position:static;padding:56px 0 72px}
- .sa-go{flex-direction:column;align-items:flex-start;gap:16px;width:max-content;max-width:min(100%,32ch)}.sa-go svg{width:112px;height:112px}#business .sa-go{max-width:min(32ch,21cqw)}
- .sa-plots>li::before,.sa-plots>li:first-child::before,.sa-plots>li:nth-child(5)::before{inset:0}
- .sa-plots>li:nth-child(n+2):nth-child(-n+5)::after{display:none}
- #farm{grid-area:1/1/2/38;padding-left:var(--pad)}
- #business{grid-area:1/44/2/67}
- #finance{grid-area:1/73/2/101;padding-right:var(--e)}
- #technology{grid-area:2/1/3/36;padding-left:var(--pad)}
- #projects{grid-area:2/44/3/101;padding-right:var(--pad)}
- .sa-plots>:is(#technology,#projects){padding-block:92px 60px}.sa-plots>#technology{padding-left:var(--pad)}.sa-plots>#projects{padding-right:var(--pad)}
- .sa-plots>#farm{padding-left:var(--pad)}.sa-plots>#finance{padding-right:var(--e)}
- .sa-plots>#farm::before{clip-path:polygon(0 0,41% 0,38% 50.96%,0 54%)}
- .sa-plots>#business::before{clip-path:polygon(41% 0,67% 0,70% 48.4%,38% 50.96%)}
- .sa-plots>#finance::before{clip-path:polygon(67% 0,100% 0,100% 46%,70% 48.4%)}
- .sa-plots>#technology::before{clip-path:polygon(0 54%,38% 50.96%,35% 100%,0 100%)}
- .sa-plots>#projects::before{clip-path:polygon(38% 50.96%,100% 46%,100% 100%,35% 100%)}
- .sa-plots>.sa-bund{display:block;position:absolute;inset:0;padding:0;pointer-events:none}
- .sa-bund::before{display:none}
- .sa-bund svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
- .sa-bund path{fill:none;stroke:var(--forest);stroke-width:4;vector-effect:non-scaling-stroke}
+.sf .ha-walk{padding-top:28px;--h:clamp(58px,6vw,86px);color:var(--thread)}
+main .sf .ha-walk p{color:#fff;font-size:var(--text-body);line-height:1.55;max-width:58ch;text-wrap:pretty}
+main .sf-b .ha-walk p{color:var(--forest)}
+html[data-lang=hi] main .sf .ha-walk p{line-height:1.75}
+@container (max-width:599px){.sf .ha-walk p{display:none}} /* on a phone this line is on the subject's own page */
+@container (min-width:600px){.sa-few{grid-template-columns:1fr 1fr;gap:0 32px}}
+@container (min-width:900px){
+ .sf{display:grid;grid-template-columns:minmax(0,1fr) clamp(380px,33cqw,480px)}
+ .sf-b{grid-template-columns:clamp(380px,33cqw,480px) minmax(0,1fr)}
+ .sf>:is(.sf-h,.sf-p,.ha-walk){grid-column:1/-1}
+ .sf-h{grid-template-columns:auto minmax(0,1fr);gap:0 40px;align-items:center;padding-bottom:24px}
+ .sf .ha-name{white-space:nowrap}
+ .sf-h .ha-say{max-width:36em}
+ .sf-pic{grid-area:2/1/3/3;contain:size;aspect-ratio:auto;width:calc(var(--pad) + 100% - clamp(380px,33cqw,480px) + 90px);height:100%}
+ .sf-b .sf-pic{margin:0 0 0 calc(clamp(380px,33cqw,480px) - 90px);width:calc(100% - clamp(380px,33cqw,480px) + 90px + var(--pad))}
+ .sf .sf-t{grid-area:2/2/3/3;margin:52px 0;padding:28px 36px 34px}
+ .sf-b .sf-t{grid-area:2/1/3/2}
+ .sf-p{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:32px;padding-top:26px}
+ .sf .ha-walk{justify-content:flex-start;gap:36px;padding-top:26px}
+ main .sf .ha-walk p{padding-bottom:16px;max-width:74ch}
 }
 
 /* 3 one question, two answers */
@@ -176,4 +168,3 @@ main .sa-faq .faq details.dd p{padding:0 0 18px;max-width:68ch;color:var(--ink-g
 .sa-on{overflow:clip}
 @container (max-width:899px){.sa-tea{justify-content:flex-start}.ha-ls11{left:0;right:calc(var(--o)*-1);border-width:0 var(--ln) var(--ln) 0;border-radius:0 0 var(--r) 0}
  .ha-ls11::before,.ha-ls11::after{left:0;right:calc(-5px - var(--d));border-width:0 2px 2px 0;border-radius:0 0 calc(var(--r) + var(--d) + 2px) 0}}
-.sa-map{scroll-margin-top:68px}
