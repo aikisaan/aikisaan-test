@@ -7,7 +7,7 @@
 main :is(.sa-two,.sa-ai,.sa-faq,.sa-on) h2{font-size:var(--text-h1);line-height:1.2;font-weight:700;text-wrap:balance}
 html[data-lang=hi] main :is(.sa-two,.sa-ai,.sa-faq,.sa-on) h2{font-size:var(--text-h1);line-height:1.4}
 
-/* 2 the five pillars: the grid of Home's six pillars, with two experts under each */
+/* 2 the five pillars: the grid of Home's six pillars, with three experts under each */
 .sp{background:var(--leafy);color:var(--forest);padding:clamp(44px,5vw,72px) var(--pad);scroll-margin-top:68px}
 .sp-h{display:grid;gap:10px;justify-items:center;text-align:center;padding-bottom:clamp(18px,2.4vw,34px)}
 main .sp-h h2,html[data-lang=hi] main .sp-h h2{font-size:var(--text-h1);line-height:1.2;font-weight:700;text-wrap:balance}
@@ -16,9 +16,9 @@ html[data-lang=hi] main .sp-h h2{line-height:1.4}
 .sp-h p a{color:inherit;font-weight:600;white-space:nowrap;text-underline-offset:4px}
 .sp-grid,.sa-few{list-style:none;padding:0}
 .sp-grid{display:grid}
-.sp-grid>li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px 18px;align-items:center;padding:26px 0 30px;border-top:1px solid var(--forest);scroll-margin-top:76px}
+.sp-grid>li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px 16px;align-items:center;padding:26px 0 30px;border-top:1px solid var(--forest);scroll-margin-top:76px}
 .sp-art{display:block;width:100%;height:auto;--cut:var(--leafy)}
-.sp-art .d{fill:var(--forest)}.sp-art .g{fill:var(--green)}.sp-art .c{fill:var(--cut)}
+.sp-art .d{fill:var(--forest)}.sp-art .g{fill:var(--green)}.sp-art .c{fill:var(--cut)}.sp-art .o{fill:var(--cut);stroke:var(--forest);stroke-linejoin:round}
 .sp-art :is(.dl,.gl,.cl){fill:none;stroke-linecap:round;stroke-linejoin:round}.sp-art .dl{stroke:var(--forest)}.sp-art .gl{stroke:var(--green)}.sp-art .cl,.sp-art .cut{stroke:var(--cut)}
 .sp-t h3{font-size:var(--text-h3);line-height:1.35;font-weight:700}
 .sp-t h3 a{color:inherit;text-decoration:none}.sp-t h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
@@ -36,23 +36,20 @@ html[data-lang=hi] .sa-who{line-height:1.6}
 @container (min-width:700px){
  .sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .sp-grid>li{grid-template-columns:minmax(0,1fr);grid-row:span 4;grid-template-rows:subgrid;row-gap:16px;align-items:start;justify-items:center;padding:30px clamp(18px,2.2cqw,32px) 34px}
- .sp-art{width:200px}
+ .sp-art{width:236px}
  .sp-t{text-align:center}.sp-t p{max-width:42ch}
  .sp-grid .sa-few{width:auto;justify-self:center;align-content:start}
  main .sp-more{justify-self:center}
  .sp-grid>li:nth-child(even){border-left:1px solid var(--forest)}
  .sp-grid>li:nth-child(-n+2){border-top:0}
  .sp-grid>li:last-child{grid-column:1/-1}
- .sp-grid>li:last-child .sa-few{grid-template-columns:repeat(2,auto);gap:0 36px}
 }
 @container (min-width:1000px){
  .sp-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
  .sp-grid>li{grid-column:span 2}.sp-grid>li:nth-child(n+4){grid-column:span 3}
  .sp-grid>li:nth-child(n){border-left:0}.sp-grid>li:is(:nth-child(2),:nth-child(3),:nth-child(5)){border-left:1px solid var(--forest)}
  .sp-grid>li:nth-child(3){border-top:0}
- .sp-grid>li:last-child .sa-few{grid-template-columns:none}
 }
-@container (min-width:1200px){.sp-grid>li:nth-child(n+4) .sa-few{grid-template-columns:repeat(2,auto);gap:0 28px}}
 
 /* 3 one question, two answers */
 .sa-two{position:relative;background:var(--forest);color:#fff;--thread:var(--sprig);--turn:clamp(44px,5vw,72px);padding:clamp(52px,6vw,88px) var(--pad) var(--turn)}
